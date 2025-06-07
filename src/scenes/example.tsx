@@ -28,7 +28,7 @@ export default makeScene2D(function* (view) {
     
   );
 
-  let initalMargin = 1000;
+  let initalMargin = view.size().y*1.5;
   gradioLogo().margin.bottom(initalMargin);
   addIcon().margin.bottom(initalMargin);
   motionCanvasLogo().margin.bottom(initalMargin);
