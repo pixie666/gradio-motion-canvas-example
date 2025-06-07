@@ -9,9 +9,7 @@ export default makeScene2D(function* (view) {
   const heartIcon = createRef<Icon>();
 
   view.add(
-    <Layout layout direction={'row'} layout
-    size={'100%'}
-    padding={100} gap={0} alignItems={'center'} justifyContent={'center'}>
+    <Layout layout direction={'row'} size={'100%'} padding={100} gap={0} alignItems={'center'} justifyContent={'center'}>
       <Img src={gradioLogo} width='25%'/>
       <Icon ref={heartIcon} icon="material-symbols-light:add-2-rounded" color="black" width='20%' margin={-30}/>
       <Img src={motionCanvasLogo} width='25%'/>
