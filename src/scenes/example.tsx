@@ -1,7 +1,8 @@
-import {Circle, makeScene2D, Img, Rect, Path, Icon} from '@motion-canvas/2d';
-import {createRef, easeInCubic, easeInOutCubic, easeOutCubic, PlopSpring, SmoothSpring, spring, all, waitFor} from '@motion-canvas/core';
-import gradioLogoSvg from '../img/gradio-color.svg';
-import motionCanvasLogoSvg from '../img/motion-canvas-logo.svg';
+import {makeScene2D, Img, Layout, Icon} from '@motion-canvas/2d';
+import {createRef, easeOutCubic, spring, all, waitFor} from '@motion-canvas/core';
+
+
+let gradioLogoSvg = "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='576'%20height='576'%20viewBox='0%200%20576%20576'%20fill='none'%3e%3cpath%20d='M287.5%20229L86%20344.5L287.5%20460L489%20344.5L287.5%20229Z'%20stroke='url(%23paint0_linear_102_7)'%20stroke-width='59'%20stroke-linejoin='round'/%3e%3cpath%20d='M287.5%20116L86%20231.5L287.5%20347L489%20231.5L287.5%20116Z'%20stroke='url(%23paint1_linear_102_7)'%20stroke-width='59'%20stroke-linejoin='round'/%3e%3cpath%20d='M86%20344L288%20229'%20stroke='url(%23paint2_linear_102_7)'%20stroke-width='59'%20stroke-linejoin='bevel'/%3e%3cdefs%3e%3clinearGradient%20id='paint0_linear_102_7'%20x1='60'%20y1='341'%20x2='429.5'%20y2='344'%20gradientUnits='userSpaceOnUse'%3e%3cstop%20stop-color='%23F9D100'/%3e%3cstop%20offset='1'%20stop-color='%23F97700'/%3e%3c/linearGradient%3e%3clinearGradient%20id='paint1_linear_102_7'%20x1='513.5'%20y1='231'%20x2='143.5'%20y2='231'%20gradientUnits='userSpaceOnUse'%3e%3cstop%20stop-color='%23F9D100'/%3e%3cstop%20offset='1'%20stop-color='%23F97700'/%3e%3c/linearGradient%3e%3clinearGradient%20id='paint2_linear_102_7'%20x1='60'%20y1='344'%20x2='428.987'%20y2='341.811'%20gradientUnits='userSpaceOnUse'%3e%3cstop%20stop-color='%23F9D100'/%3e%3cstop%20offset='1'%20stop-color='%23F97700'/%3e%3c/linearGradient%3e%3c/defs%3e%3c/svg%3e"
 
 export default makeScene2D(function* (view) {
   // Create your animations here
@@ -16,14 +17,14 @@ export default makeScene2D(function* (view) {
 
 
   view.add(
-    <Rect layout direction={'row'} size={'100%'} padding={100} gap={0} alignItems={'center'} justifyContent={'center'} color='red'>
+    <Layout layout direction={'row'} size={'100%'} padding={100} gap={0} alignItems={'center'} justifyContent={'center'}>
       <Img ref={gradioLogo} src={gradioLogoSvg} width='25%' offset={[1,2]}/>
       <Icon ref={addIcon} icon="material-symbols-light:add-2-rounded" color="#404040" width='20%' margin={-10} />
-      <Img ref={motionCanvasLogo} src={motionCanvasLogoSvg} width='25%'  margin={-10} />
+      <Img ref={motionCanvasLogo} src="https://motioncanvas.io/img/logo.svg" width='25%'  margin={-10} />
       <Icon ref={plusIcon} icon="material-symbols-light:equal" color="#404040" width='20%' margin={-30} />
       <Icon ref={heartIcon} icon="material-symbols-light:favorite" color="#ff6470" width='25%' />
       {/* Placeholder heart icon as favorite */}
-    </Rect>
+    </Layout>
     
   );
 
